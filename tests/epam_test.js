@@ -1,0 +1,1 @@
+const puppeteer = require('puppeteer');\n\n(async () => {\n  const browser = await puppeteer.launch();\n  const page = await browser.newPage();\n\n  // Step 1: Navigate to https://www.epam.com/\n  await page.goto('https://www.epam.com/');\n  await page.waitForSelector('header');
